@@ -8,7 +8,7 @@ import Brusl from "./Components/Brusl";
 import Tools from "./Components/Tools";
 import Home from "./Components/Home";
 import Footer from "./Components/Footer";
-
+import Plan from "./Components/Plan";
 const App = () => {
   const [activePage, setActivePage] = useState("home");
 
@@ -20,6 +20,7 @@ const App = () => {
     brusl: <Brusl />,
     colmar: <Colmar />,
     tools: <Tools />,
+    plan: <Plan />,
   };
 
   const labelCn = {
@@ -29,6 +30,7 @@ const App = () => {
     brusl: "布魯塞爾",
     colmar: "其他景點/資訊",
     tools: "下載連結",
+    plan: "日期",
   };
   const labelFr = {
     paris: "Paris",
@@ -37,6 +39,7 @@ const App = () => {
     brusl: "Brussels",
     colmar: "Extra",
     tools: "注意事項",
+    plan: "schedule",
   };
 
   return (

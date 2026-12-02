@@ -18,7 +18,7 @@ body {
   color-scheme: light dark; /* 讓瀏覽器尊重原本的配色 */
 }
 .footer,
-#header {
+.plan #header {
   margin: 0;
   background-color: rgb(177, 131, 74);
   margin-top: auto;
@@ -350,4 +350,10 @@ select {
 .hotel > a {
   color: rgba(55, 129, 219, 0.983) !important;
   text-decoration-skip-ink: none;
+}
+.plan img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
 }
