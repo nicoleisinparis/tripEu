@@ -269,9 +269,6 @@ select {
   gap: 8px;
   /* width: 100%; */
 }
-.galleries {
-  margin: 25px;
-}
 
 /* .phone {
   height: 64px; /* keep the row/blank space the same */
