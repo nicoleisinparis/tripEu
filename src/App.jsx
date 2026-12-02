@@ -26,23 +26,23 @@ const App = () => {
     paris: "巴黎",
     sud: "普羅旺斯",
     smichel: "聖米歇爾",
-    colmar: "科爾馬",
     brusl: "布魯塞爾",
+    colmar: "科爾馬",
     tools: "下載工具",
   };
   const labelFr = {
     paris: "Paris",
     sud: "Provence",
     smichel: "M. St-Michel",
-    colmar: "Colmar",
     brusl: "Brussels",
+    colmar: "Colmar",
     tools: "注意事項",
   };
 
   return (
     <section id="center">
       <div id="header">
-        <h1> 法國跳團走透透 </h1>
+        <h1> 甜媽帥爸脱隊自由行 </h1>
       </div>
       <div className="menu">
         {Object.keys(pages)
