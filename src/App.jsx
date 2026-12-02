@@ -17,8 +17,8 @@ const App = () => {
     paris: <Paris />,
     sud: <Sud />,
     smichel: <Smichel />,
-    colmar: <Colmar />,
     brusl: <Brusl />,
+    colmar: <Colmar />,
     tools: <Tools />,
   };
 
@@ -27,22 +27,22 @@ const App = () => {
     sud: "普羅旺斯",
     smichel: "聖米歇爾",
     brusl: "布魯塞爾",
-    colmar: "科爾馬",
-    tools: "下載工具",
+    colmar: "其他景點/資訊",
+    tools: "下載連結",
   };
   const labelFr = {
     paris: "Paris",
     sud: "Provence",
     smichel: "M. St-Michel",
     brusl: "Brussels",
-    colmar: "Colmar",
+    colmar: "Extra",
     tools: "注意事項",
   };
 
   return (
     <section id="center">
       <div id="header">
-        <h1> 甜媽帥爸脱隊自由行 </h1>
+        <h1 className="sparkle-text">甜媽帥父脱隊自由行</h1>
       </div>
       <div className="menu">
         {Object.keys(pages)

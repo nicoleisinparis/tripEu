@@ -1,8 +1,6 @@
-import boltLogo from "../assets/boltlogo.png";
-import bolt from "../assets/bolt.png";
 const Tools = () => {
   return (
-    <div>
+    <div className="info">
       <h2>App工具</h2>
       <div className="bus">
         <div className="software">
@@ -44,17 +42,38 @@ const Tools = () => {
             </a>
           </div>
         </div>
+
         <div className="software">
-          <img src={boltLogo} alt="boltlogo" />
+          <img src="https://res.cloudinary.com/dabohvtpk/image/upload/v1796215455/bolt_bfv7bo.png" />
           <p>計程車</p>
-          <div className="phone1">
-            <img src={bolt} alt="bolt" />
+          <div className="phone">
+            <a href="https://apps.apple.com/ee/app/bolt-request-a-ride/id675033630">
+              <img
+                src="https://img.icons8.com/plasticine/100/iphone-x.png"
+                alt="iphone-x"
+              />
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=ee.mtakso.client">
+              <img
+                src="https://img.icons8.com/plasticine/100/android-os.png"
+                alt="QR-code"
+              />
+            </a>
           </div>
         </div>
       </div>
+      <h2>飯店住宿</h2>
+      <div className="hotel">
+        <a
+          href="https://www.booking.com/hotel/fr/echappee-lumineux-3-chambres-clim-centre-ville.zh-tw.html?aid=304142&label=mkt123sc-8cadc70f-6b99-49dc-9ccb-a99dd2673f20&sid=143b61d94a1fa912d2d8934de3ea18e0&all_sr_blocks=1458557901_417178353_6_0_0&checkin=2027-02-25&checkout=2027-03-01&dest_id=-1409631&dest_type=city&dist=0&group_adults=5&group_children=0&hapos=2&highlighted_blocks=1458557901_417178353_6_0_0&hpos=2&map=1&matching_block_id=1458557901_417178353_6_0_0&no_rooms=1&req_adults=5&req_children=0&room1=A%2CA%2CA%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1458557901_417178353_6_0_0__60484&srepoch=1790593287&srpvid=5c504d6b50c60a22&type=total&ucfs=1&chal_t=1796213293435&force_referer=#map_closed"
+          target="_blank"
+          rel="hotel"
+        >
+          Echappée - Lumineux 3 chambres, Clim, Centre-ville
+        </a>
+      </div>
+      <h2>注意事項</h2>
       <div className="detail">
-        <h2>注意事項</h2>
-        <br />
         <li>
           <p>體感偏凍：</p>
           二月份法國全境普遍寒冷，巴黎體感風大且多陰天，平均氣溫大約落在

@@ -80,6 +80,14 @@ body {
     font-size: 20px;
     padding: 10px;
   }
+
+  h7 {
+    color: rgba(55, 129, 219, 0.983);
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+  }
   a {
     font-size: 16px;
     color: black;
@@ -113,7 +121,8 @@ body {
     margin: 0px 4px;
   }
   em {
-    color: white;
+    font-size: 14px;
+    color: rgb(232, 69, 69);
   }
 
   .place {
@@ -130,6 +139,10 @@ body {
 
 .history b,
 .structure b,
+.bookshop b,
+.boat b,
+.galleries b,
+.hotel b,
 .visit b {
   display: block; /* 讓 <b> 變成區塊元素，自動換行 */
   margin-top: 16px; /* 標題上方的間距 */
@@ -235,6 +248,7 @@ select {
 }
 
 .software {
+  flex: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -253,7 +267,12 @@ select {
   display: flex;
   justify-content: center;
   gap: 8px;
+  /* width: 100%; */
 }
+.galleries {
+  margin: 25px;
+}
+
 /* .phone {
   height: 64px; /* keep the row/blank space the same */
 /*overflow: visible;
@@ -263,7 +282,7 @@ select {
   width: 150px;
   height: 150px;
   object-fit: contain;
-  flex: none;
+  /* flex: none; */
 }
 
 .software p {
@@ -291,10 +310,47 @@ select {
     margin: 0 0 12px;
   }
 }
-.bus > :nth-child(3) img {
-  width: 400px;
-  height: auto;
-}
+
 .phone1 img {
   padding-top: 18px;
+}
+.sparkle-text {
+  display: inline-block;
+  font-size: 3rem;
+  font-weight: 900;
+  background: linear-gradient(
+    120deg,
+    rgba(253, 133, 221, 0.983),
+    #818cf8,
+    #22d3ee,
+    #f0abfc
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent; /* ← this is the key missing line */
+  color: transparent;
+  animation: shimmer 3s linear infinite;
+  display: inline-block;
+  line-height: 1.15;
+  /* padding-bottom: 0.15em; */
+  /* margin-bottom: -0.15em; compensates so layout doesn't shift */
+}
+
+@keyframes shimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 10px;
+  margin: 25px;
+}
+
+.hotel > a {
+  color: rgba(55, 129, 219, 0.983) !important;
+  text-decoration-skip-ink: none;
 }
