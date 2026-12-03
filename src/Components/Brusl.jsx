@@ -20,10 +20,17 @@ const Brusl = () => {
       </div>
 
       <a className="walk">
-        建議行程 ：大廣場 (看金箔與摸雕像) ➔ 聖休伯特拱廊街(賞巧克力窗) ➔
-        尿尿小妹 ➔ 聖彌額爾大教堂(看皇家大殿) ➔
-        證券交易所廣場(看羅丹雕刻與街頭藝人) ➔ 聖蓋瑞市集區(紅磚老街)➔ 尿尿小狗
-        ➔ 尿尿小童 ＆ 丁丁漫畫牆 ➔ 往南走上坡 ➔ 最高法院觀景台
+        建議行程 ：大廣場 (看金箔與摸雕像) ➔ Everard t'Serclaes ➔ 尿尿小童 ➔
+        丁丁漫畫牆 ➔ 證券交易所廣場(看羅丹雕刻與街頭藝人) ➔
+        聖蓋瑞市集區(紅磚老街) ➔ 黑塔 ➔ 尿尿小妹 ➔ 聖休伯特拱廊街(賞巧克力窗) ➔
+        ➔ 聖彌額爾大教堂(看皇家大殿) ➔ 往南走上坡 ➔ 最高法院觀景台
+      </a>
+      <br />
+      <a
+        className="link"
+        href="https://www.google.com/maps/dir/Grand+Place,+1000+Bruxelles,+%E6%AF%94%E5%88%A9%E6%99%82/%E5%B0%BF%E5%B0%BF%E5%B0%8F%E7%AB%A5+%E6%AF%94%E5%88%A9%E6%99%82+Bruxelles,+%E9%83%B5%E5%8D%80%E7%B7%A8%E8%99%9F:+1000/Rue+de+l'%C3%89tuve+37,+1000+Bruxelles,+%E6%AF%94%E5%88%A9%E6%99%82/LA+BOURSE,+Rue+de+la+Bourse,+1000+Bruxelles,+%E6%AF%94%E5%88%A9%E6%99%82/Halles+Saint-G%C3%A9ry,+Pl.+Saint-G%C3%A9ry+1,+1000+Bruxelles,+%E6%AF%94%E5%88%A9%E6%99%82/%E9%BB%91%E5%A1%94+1000%E6%AF%94%E5%88%A9%E6%99%82+Bruxelles,+Pl.+Sainte-Catherine/%E5%B0%BF%E5%B0%BF%E5%B0%8F%E5%A6%B9+1000%E6%AF%94%E5%88%A9%E6%99%82+Bruxelles,+Imp.+de+la+Fid%C3%A9lit%C3%A9/%E8%81%96%E4%BC%91%E4%BC%AF%E7%89%B9%E6%8B%B1%E5%BB%8A%E8%A1%97+1000%E6%AF%94%E5%88%A9%E6%99%82+Bruxelles,+Galerie+du+Roi/%E8%81%96%E5%BD%8C%E9%A1%8D%E7%88%BE%E8%81%96%E5%8F%A4%E9%83%BD%E5%8B%92%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82+1000%E6%AF%94%E5%88%A9%E6%99%82+Bruxelles,+Esp.+de+la+Sainte-Gudule/%E5%B8%83%E9%AD%AF%E5%A1%9E%E7%88%BE%E5%8F%B8%E6%B3%95%E5%AE%AE+1000%E6%AF%94%E5%88%A9%E6%99%82+Bruxelles,+Pl.+Poelaert/@50.8434467,4.3431959,15z/data=!3m1!4b1!4m62!4m61!1m5!1m1!1s0x47c3c47f4a1f4f63:0x250965f19f5d168!2m2!1d4.3524579!2d50.8467824!1m5!1m1!1s0x47c3c479195e3dd1:0x17b840a620b0c11f!2m2!1d4.3499887!2d50.8449907!1m5!1m1!1s0x47c3c478e26151df:0x39af5084266a338f!2m2!1d4.35028!2d50.8453565!1m5!1m1!1s0x47c3c37db92dd907:0xa82eba60d959d1f3!2m2!1d4.3508541!2d50.8480633!1m5!1m1!1s0x47c3c4780980124b:0x4ed2b1525ec3261b!2m2!1d4.347138!2d50.8478986!1m5!1m1!1s0x47c3c386ff0f3acb:0xa85d80a1d9b2b418!2m2!1d4.3498182!2d50.8508117!1m5!1m1!1s0x47c3c38097ed35f5:0xf1c10adbebd94f71!2m2!1d4.3540406!2d50.8484807!1m5!1m1!1s0x47c3c47f6ec755bb:0x131e072ac2a7d730!2m2!1d4.3552506!2d50.8480832!1m5!1m1!1s0x47c3c37fff7836bd:0x84857a9ed38423cd!2m2!1d4.3601497!2d50.8479083!1m5!1m1!1s0x47c3c4632d2fa3cf:0x1d07903f1d5e205!2m2!1d4.3516068!2d50.8366449!3e2?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+      >
+        路線
       </a>
       <div className="history">
         <h4>老城區 - 關鍵歷史</h4>
@@ -80,7 +87,6 @@ const Brusl = () => {
         <p>
           從大廣場往西南側巷子走，拱門下藏著這座平民英雄的青銅側臥雕像。傳說用右手觸摸他的手臂，能帶來一整年的幸運
         </p>
-
         <div className="detail">
           <li>尿尿小童（Manneken Pis）</li>
           <p>
@@ -91,15 +97,9 @@ const Brusl = () => {
           <p>
             就在尿尿小童雕像的斜對面建築外牆上。布魯塞爾是漫畫之都。這面巨大的牆面彩繪將漫畫主角丁丁、他的小狗和船長，完美融合在真實建築的戶外防火逃生梯上，是城內最經典的免費拍照打卡牆。
           </p>
-          <li>尿尿小狗（Het Zinneke）</li>{" "}
-          <p>
-            從尿尿小童繼續往西北徒步約 8 分鐘（Chartreux 街轉角）。設立於 1998
-            年，它是一隻青銅混種犬，正對著路邊的防撞鐵柱抬腿尿尿，完全與街景融合，非常有布魯塞爾式的現代街頭幽默
-          </p>
         </div>
         <h4>大廣場【西北側】</h4>
         <a>步行 5~10'(希臘神殿與中世紀老城中心)</a>
-
         <div className="detail">
           <b>布魯塞爾證券交易所與大廣場（La Bourse）</b>
           <p>
@@ -148,6 +148,63 @@ const Brusl = () => {
             度俯瞰整座布魯塞爾低地勢老城區的壯麗全景。雖然它是高台，但不用進花園，純粹是個巨大的石頭觀景大廣場，是看城市屋頂天際線最棒的戶外景點
           </p>
         </div>
+        <h4>啤酒與巧克力</h4>
+        <a>
+          一提到比利時，沒有人不知道他們的啤酒和巧克力，其傳統與技藝，都被列入世界非物質文化遺產
+        </a>
+        <h4>啤酒</h4>
+        比利時啤酒的風格涵蓋了多種獨特類型：
+        <p>
+          在飲用文化上，比利時啤酒講究專屬酒杯的儀式感，且酒精濃度通常較高（淡愛爾常從5-6%起跳）。
+          ⁠其酵母帶有明顯的水果、酯類或香料氣息，且多採用瓶內二次發酵，使風味隨時間變化，無論是冷飲加熱飲，皆展現歐式細緻的浪漫與深厚的歷史底蘊。
+        </p>
+        <b>修道院啤酒</b>
+        <p>
+          分為特拉普（Trappist，由修道院僧侶或員工生產）與仿製修道院啤酒，經典款式包括深琥珀色的Dubbel（帶焦糖、果乾風味）與淡金色的Tripel（果香與爽冽尾韻）。
+          ⁠
+        </p>
+        <b>白啤酒（Witbier）</b>
+        <p>
+          使用未發芽小麥並添加香料，酒體混濁、苦味低，適合冰鎮飲用，是入門首選。{" "}
+        </p>
+        <b>酸啤酒</b>
+        <p>
+          如Lambic（自然酸釀）與法蘭德斯酸啤，利用野生酵母或微生物發酵，呈現獨特的酸味與果香。
+        </p>
+        <b>其他</b>
+        <p>
+          包括酒精濃度較高的烈愛爾、帶有煙燻感的Orval，以及近年興起的無酒精啤酒。
+        </p>
+        <br />
+        <a
+          className="link"
+          href="https://www.google.com/maps/dir/Rue+de+Tabora+11,+1000+Bruxelles,+%E6%AF%94%E5%88%A9%E6%99%82/Imp.+des+Cadeaux+3,+1000+Bruxelles,+%E6%AF%94%E5%88%A9%E6%99%82/Imp.+Sainte-P%C3%A9tronille,+1000+Bruxelles,+%E6%AF%94%E5%88%A9%E6%99%82/Moeder+Lambic+Fontainas,+Pl.+Fontainas+8,+1000+Bruxelles,+%E6%AF%94%E5%88%A9%E6%99%82/@50.8467554,4.3476318,17z/data=!3m1!4b1!4m26!4m25!1m5!1m1!1s0x47c3c38759768281:0x5e19165c74870692!2m2!1d4.3514103!2d50.8482321!1m5!1m1!1s0x47c3c387530f34d3:0x756e4bd031355242!2m2!1d4.352206!2d50.8483399!1m5!1m1!1s0x47c3c47f5c5a9bcf:0xfe503aa82fb7493c!2m2!1d4.3535944!2d50.8474315!1m5!1m1!1s0x47c3c479c912285d:0xdc0c933eb153970b!2m2!1d4.3469668!2d50.8451368!3e2?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+        >
+          酒吧地圖
+        </a>
+        <br />
+        <b>À la Becasse</b>
+        <p>Rue de Tabora 11 </p>
+        <b>À l'Imaige Nostre Dame 最老的 </b>
+        <p>Imp. des Cadeaux 3</p>
+        <b>L'Estaminet de Toone 木偶劇場附設酒吧</b>
+        <p>Impasse Sainte Pétronille 66 Rue du Marché-aux-Herbes</p>
+        <b>Moeder Lambic Fontainas 滿滿的生啤</b>
+        <p>Place Fontainas 8</p>
+        <br />
+        <h5>巧克力</h5>
+        <p>
+          經典老牌 :
+          Neuhaus，1857年創立的老牌，口味經典。Mary，1919年成立的皇室認證品牌。Corné
+          Port-Royal，1932創立於布魯塞爾
+        </p>
+        <br />
+        <p>精品與時尚 : Pierre Marcolini</p>
+        <br />
+        <p>
+          大眾：Leonidas價格親民的百年品牌 (聖休伯特拱廊街、Rue au Beurre 34, la
+          bourse)。Galler超市都可以買得到。
+        </p>
       </div>
     </div>
   );

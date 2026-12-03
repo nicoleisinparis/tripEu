@@ -61,6 +61,24 @@ const Tools = () => {
             </a>
           </div>
         </div>
+        <div className="software">
+          <img src="https://res.cloudinary.com/dabohvtpk/image/upload/v1796322799/unnamed_ma7phg.webp" />
+          <p>Toilets in Paris 巴黎廁所搜尋</p>
+          <div className="phone">
+            <a href="https://apps.apple.com/us/app/toilets-paris-restroom-paris/id1360510888">
+              <img
+                src="https://img.icons8.com/plasticine/100/iphone-x.png"
+                alt="iphone-x"
+              />
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.magetys.sanisettes">
+              <img
+                src="https://img.icons8.com/plasticine/100/android-os.png"
+                alt="QR-code"
+              />
+            </a>
+          </div>
+        </div>
       </div>
       <h2>飯店住宿</h2>
       <div className="hotel">
@@ -71,39 +89,40 @@ const Tools = () => {
         >
           Echappée - Lumineux 3 chambres, Clim, Centre-ville
         </a>
+        <br />
       </div>
-      <h2>注意事項</h2>
-      <div className="detail">
-        <li>
-          <p>體感偏凍：</p>
-          二月份法國全境普遍寒冷，巴黎體感風大且多陰天，平均氣溫大約落在
-          3-9度之間。有點刺骨的寒風。南法天氣比巴黎好一點，氣溫約
-          5-13度，法國商店都有暖氣。建議採取洋蔥式穿法，最內一件不要穿太厚以免，因為店內暖氣太強而流汗。除了厚毛衣與羽絨大衣，帽子、圍巾和手套至關重要。在風大時，保護好頭部與耳朵能提升溫度，也可考慮暖暖包。如果運氣好碰到從阿爾卑斯山吹向地中海的強烈乾冷陣風，包好就沒事了。
-        </li>
-        <li>
-          <p>白晝短暫：</p>
-          二月的白天較短，通常約8點日出，下午5點半至6點前天就黑了。許多古堡或戶外景點會採用冬季營業時間並提早關門。所以事先查詢相關資料。
-        </li>
-        <li>
-          <p>預防偷竊：</p>
-          如果不安心，建議紙鈔、護照放置內襯式腰包。背包換到胸前背，手機繫著繩線。要不然就神明的保佑也是有加分的。
-        </li>
-        <li>
-          <p>飲食：</p>
-          法國全境可飲自來水，但因為冬天寒冷，建議熱過再喝，餐廳喝水不用錢，除非要求瓶裝水。法國廁所很少，所以建議以小口飲水，減少突然想上廁所的機會。
-        </li>
-        <li>
-          <p>購物：</p>2027年冬季打折為1月6號-2月2號，如果想網購，我可以代收。
-        </li>
-        <li>
-          <p>交通：</p>
-          巴黎地鐵老舊，或是人的意外，如搭火車，建議提早出門，免得地鐵有突發事件無法趕上火車。
-        </li>
+      {/* <div className="ticket">
+        <h2>火車票</h2>
+        <a href="https://www.sncf-connect.com/redirect?pnrRef=PRTSFJ&name=HUANG&rfrr=VscMailConf_Travel_AftersaleWeb&redirection_type=TRIP_IMPORT">
+          聖米歇爾車票
+        </a>
+        <br />
+        <a href="https://www.sncf-connect.com/redirect?pnrRef=WM7VZT&name=HUANG&rfrr=VscMailConf_Travel_AftersaleWeb&redirection_type=TRIP_IMPORT">
+          布魯賽爾車票
+        </a>
+        <br />
+        <a href="https://www.sncf-connect.com/redirect?pnrRef=3DM555&name=HUANG&rfrr=VscMailConf_Travel_AftersaleWeb&redirection_type=TRIP_IMPORT">
+          Wei Wen-chuan 南法去程車票
+        </a>
+        <br />
+        <a href="https://www.sncf-connect.com/redirect?pnrRef=TBUGT8&name=LEE&rfrr=VscMailConf_Travel_AftersaleWeb&redirection_type=TRIP_IMPORT">
+          另外4人南法去程車票
+        </a>
+        <br />
+        <a href="https://www.sncf-connect.com/redirect?pnrRef=5RQ79P&name=HUANG&rfrr=VscMailConf_Travel_AftersaleWeb&redirection_type=TRIP_IMPORT">
+          南法回程
+        </a>
         <p>
-          善用網路資訊：出門時先把地址輸入線上地圖，迷路直接入地鐵再到想要的地方就可。遇到事件靜心對待，沒有不能解決的問題。現在網路資料充足，幾乎沒有AI回答不出來的問題，用來收尋旅行資料綽綽有餘
-          (但不建議生活依賴它)。
+          打開車票連結，往下拉到 <span> Qui voyage? </span>
+          大家的名字下方有個 <span>"voir vos billets"</span>
+          的按鈕。這時大家的車票會出現 然後選擇在自己的名字裡的
+          <span> "Voir l'eubillet(PDF)" </span> 按鈕下載。
         </p>
-      </div>
+        <p>
+          回程 : 打開連結。火車時間上面按<span>"Trajet retour"</span>
+          按鈕，跟著上面的方式繼續下載。
+        </p>
+      </div> */}
     </div>
   );
 };

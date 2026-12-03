@@ -3,12 +3,13 @@ import "./App.css";
 import Paris from "./Components/Paris";
 import Sud from "./Components/Sud";
 import Smichel from "./Components/Smichel";
-import Colmar from "./Components/Colmar";
+import extra from "./Components/Extra";
 import Brusl from "./Components/Brusl";
 import Tools from "./Components/Tools";
 import Home from "./Components/Home";
 import Footer from "./Components/Footer";
 import Plan from "./Components/Plan";
+import Extra from "./Components/Extra";
 const App = () => {
   const [activePage, setActivePage] = useState("home");
 
@@ -18,7 +19,7 @@ const App = () => {
     sud: <Sud />,
     smichel: <Smichel />,
     brusl: <Brusl />,
-    colmar: <Colmar />,
+    extra: <Extra />,
     tools: <Tools />,
     plan: <Plan />,
   };
@@ -28,7 +29,7 @@ const App = () => {
     sud: "普羅旺斯",
     smichel: "聖米歇爾",
     brusl: "布魯塞爾",
-    colmar: "其他景點/資訊",
+    extra: "巴黎小品",
     tools: "下載連結",
     plan: "日期",
   };
@@ -37,7 +38,7 @@ const App = () => {
     sud: "Provence",
     smichel: "M. St-Michel",
     brusl: "Brussels",
-    colmar: "Extra",
+    extra: "Extra",
     tools: "注意事項",
     plan: "schedule",
   };

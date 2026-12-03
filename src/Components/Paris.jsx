@@ -21,6 +21,13 @@ const Paris = () => {
         聖母院 ➔ 市政府 ➔ 羅浮宮 ➔ 杜樂麗花園 ➔ 協和廣場 ➔ 大皇宮 ➔ 小皇宮 ➔
         亞歷山大橋 ➔ 香榭大道 ➔ 凱旋門 ➔ 海洋公園(拍巴黎全景) ➔ 巴黎鐵塔
       </a>
+      <br />
+      <a
+        className="link"
+        href="https://www.google.com/maps/dir/%E5%B7%B4%E9%BB%8E%E5%B8%82%E6%94%BF%E5%BB%B3+75004,+Paris/%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2+75004,+Paris,+Parvis+Notre-Dame+-+Pl.+Jean-Paul+II/%E7%BE%85%E6%B5%AE%E5%AE%AE+75001,+Paris/%E6%9D%9C%E6%A8%82%E9%BA%97%E8%8A%B1%E5%9C%92+Paris,+%E9%83%B5%E5%8D%80%E7%B7%A8%E8%99%9F:+75001/%E5%8D%94%E5%92%8C%E5%BB%A3%E5%A0%B4+75008,+Paris/%E5%B7%B4%E9%BB%8E%E5%A4%A7%E7%9A%87%E5%AE%AE+Paris,+%E9%83%B5%E5%8D%80%E7%B7%A8%E8%99%9F:+75008/%E4%BA%9E%E6%AD%B7%E5%B1%B1%E5%A4%A7%E4%B8%89%E4%B8%96%E6%A9%8B+75008,+Paris,+Pont+Alexandre+III/%E5%B7%B4%E9%BB%8E%E5%87%B1%E6%97%8B%E9%96%80+75008,+Paris,+Pl.+Charles+de+Gaulle/Trocad%C3%A9ro,+75116+Paris/@48.8636279,2.2781883,13z/data=!3m2!4b1!5s0x47f112d46c2f6eef:0xfb8a933f53aec2c6!4m61!4m60!1m5!1m1!1s0x47e671fdb38f5b8b:0xc0345272f10c1f6e!2m2!1d2.3524135!2d48.8564826!1m10!1m1!1s0x47e671e19ff53a01:0x36401da7abfa068d!2m2!1d2.3499021!2d48.8529682!3m4!1m2!1d2.3417334!2d48.8564053!3s0x47e66e207faf4c6b:0x8cd005a4a54d1570!1m5!1m1!1s0x47e671d877937b0f:0xb975fcfa192f84d4!2m2!1d2.337644!2d48.8606111!1m5!1m1!1s0x47e66e2c30000001:0xc219db09e1bfefc7!2m2!1d2.3274943!2d48.8634916!1m5!1m1!1s0x47e66fcd61ae0a01:0x18030de10e25ab2c!2m2!1d2.3212357!2d48.8656331!1m5!1m1!1s0x47e66fd048eedcd1:0x499b45575147a06b!2m2!1d2.3124544!2d48.8661091!1m5!1m1!1s0x47e66fd057a1f0b9:0xeb0032bf06974d4f!2m2!1d2.313559!2d48.8638995!1m5!1m1!1s0x47e66fec70fb1d8f:0xd9b5676e112e643d!2m2!1d2.2950275!2d48.8737917!1m5!1m1!1s0x47e66ffcab8c480d:0xb9fdbdaba8bbcbb9!2m2!1d2.2884502!2d48.8621498!3e2?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+      >
+        路線
+      </a>
       <div className="history">
         <h4>關鍵歷史</h4>
         <p>
@@ -33,6 +40,12 @@ const Paris = () => {
           亞歷山大三世橋，奠定了現代巴黎的城市輪廓。
         </p>
         <h4>西岱島與塞納河左岸</h4>
+        <a
+          className="link"
+          href="https://www.google.com/maps/dir/H%C3%B4tel+de+Ville,+75004+Paris/%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2+75004,+Paris,+Parvis+Notre-Dame+-+Pl.+Jean-Paul+II/%E8%8E%8E%E5%A3%AB%E6%AF%94%E4%BA%9E%E6%9B%B8%E5%BA%97+75005,+Paris,+Rue+de+la+B%C3%BBcherie/%E8%81%96%E5%BE%92%E7%A6%AE%E6%8B%9C%E5%A0%82+75001,+Paris,+Bd+du+Palais/%E5%B7%B4%E9%BB%8E%E5%8F%A4%E7%9B%A3%E7%8D%84+75001,+Paris,+Bd+du+Palais/@48.8550531,2.3437339,17z/data=!3m1!5s0x47e671e007b53e9d:0x5470907e982e385a!4m32!4m31!1m5!1m1!1s0x47e66e1dc0611361:0x3df254a015ae71ea!2m2!1d2.3522047!2d48.8572513!1m5!1m1!1s0x47e671e19ff53a01:0x36401da7abfa068d!2m2!1d2.3499021!2d48.8529682!1m5!1m1!1s0x47e671e11e57b6ff:0x1338ace04de752b3!2m2!1d2.3471629!2d48.8525881!1m5!1m1!1s0x47e66e1fd8767d47:0x33f441f9dc242768!2m2!1d2.3449609!2d48.855375!1m5!1m1!1s0x47e66e1fd8767d47:0x90ca4b466cb6316a!2m2!1d2.3454953!2d48.8560114!3e2?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+        >
+          路線
+        </a>
         <b>巴黎聖母院（Notre-Dame de Paris） </b>
         <p>
           哥德式建築典範，1163 年動工、1345 年完工。2019 年大火後於 2024
@@ -55,6 +68,12 @@ const Paris = () => {
         </p>
 
         <h4>右岸中軸線（羅浮宮 → 凱旋門）</h4>
+        <a
+          className="link"
+          href="https://www.google.com/maps/dir/%E7%BE%85%E6%B5%AE%E5%AE%AE+75001,+Paris/%E6%9D%9C%E6%A8%82%E9%BA%97%E8%8A%B1%E5%9C%92+Paris,+%E9%83%B5%E5%8D%80%E7%B7%A8%E8%99%9F:+75001/%E5%8D%94%E5%92%8C%E5%BB%A3%E5%A0%B4+75008,+Paris/%E5%B7%B4%E9%BB%8E%E5%87%B1%E6%97%8B%E9%96%80+75008,+Paris,+Pl.+Charles+de+Gaulle/Trocad%C3%A9ro,+75116+Paris/@48.8675193,2.2914034,14z/data=!3m2!4b1!5s0x47f112d46c2f6eef:0xfb8a933f53aec2c6!4m32!4m31!1m5!1m1!1s0x47e671d877937b0f:0xb975fcfa192f84d4!2m2!1d2.337644!2d48.8606111!1m5!1m1!1s0x47e66e2c30000001:0xc219db09e1bfefc7!2m2!1d2.3274943!2d48.8634916!1m5!1m1!1s0x47e66fcd61ae0a01:0x18030de10e25ab2c!2m2!1d2.3212357!2d48.8656331!1m5!1m1!1s0x47e66fec70fb1d8f:0xd9b5676e112e643d!2m2!1d2.2950275!2d48.8737917!1m5!1m1!1s0x47e66ffcab8c480d:0xb9fdbdaba8bbcbb9!2m2!1d2.2884502!2d48.8621498!3e2?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+        >
+          路線
+        </a>
         <b> 羅浮宮（Musée du Louvre）</b>
         <p>
           世界最大博物館，藏品超過 35
@@ -84,6 +103,12 @@ const Paris = () => {
 
       <div className="visit">
         <h4>大皇宮—小皇宮—亞歷山大橋（塞納河右岸）</h4>
+        <a
+          className="link"
+          href="https://www.google.com/maps/dir/%E5%B7%B4%E9%BB%8E%E5%A4%A7%E7%9A%87%E5%AE%AE+Paris,+%E9%83%B5%E5%8D%80%E7%B7%A8%E8%99%9F:+75008/%E5%B0%8F%E7%9A%87%E5%AE%AE+Paris,+Av.+Winston+Churchill,+%E9%83%B5%E5%8D%80%E7%B7%A8%E8%99%9F:+75008/%E4%BA%9E%E6%AD%B7%E5%B1%B1%E5%A4%A7%E4%B8%89%E4%B8%96%E6%A9%8B+75008,+Paris,+Pont+Alexandre+III/@48.8650078,2.3109471,17z/data=!3m2!4b1!5s0x47f112d46c2f6eef:0xfb8a933f53aec2c6!4m20!4m19!1m5!1m1!1s0x47e66fd048eedcd1:0x499b45575147a06b!2m2!1d2.3124544!2d48.8661091!1m5!1m1!1s0x47e66fd1ce8f4349:0xf3f5be813dd2469c!2m2!1d2.3145896!2d48.8660479!1m5!1m1!1s0x47e66fd057a1f0b9:0xeb0032bf06974d4f!2m2!1d2.313559!2d48.8638995!3e2?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+        >
+          路線
+        </a>
         <b>大皇宮（Grand Palais）</b>
         <p>
           1900年世界博覽會所建，正面長240公尺、高43公尺，鋼筋混凝土與玻璃穹頂結構。現為大型展覽與時裝秀場地，常設展需購票。
@@ -110,6 +135,12 @@ const Paris = () => {
         </p>
 
         <h4>蒙馬特高地（18 區）</h4>
+        <a
+          className="link"
+          href="https://www.google.com/maps/dir/Anvers,+75018+Paris/%E8%81%96%E5%BF%83%E5%A0%82+75018,+Paris,+Rue+du+Chevalier+de+la+Barre/%E5%B0%8F%E4%B8%98%E5%BB%A3%E5%A0%B4+75018,+Paris,+Pl.+du+Tertre/Vigne+du+Clos+Montmartre,+18+Rue+des+Saules,+75018+Paris/La+Maison+Rose,+2+Rue+de+l'Abreuvoir,+75018+Paris/Le+Passe-Muraille,+Pl.+Marcel+Aym%C3%A9,+75018+Paris/83+Rue+Lepic,+75018+Paris/%E5%85%A9%E5%80%8B%E9%A2%A8%E8%BB%8A%E5%92%96%E5%95%A1%E9%A4%A8+75018,+Paris,+Rue+Lepic/%E7%B4%85%E7%A3%A8%E5%9D%8A+75018,+Paris,+Bd+de+Clichy/@48.8855986,2.3330104,16z/data=!3m2!4b1!5s0x47e66e4249177a63:0xcd0bc33689d7520a!4m56!4m55!1m5!1m1!1s0x47e66e424970d8b5:0xb94b777036e2543!2m2!1d2.3440843!2d48.8828912!1m5!1m1!1s0x47e66e4334868de3:0xcfc3870abe2b8519!2m2!1d2.3431043!2d48.8867046!1m5!1m1!1s0x47e66e4ffe8fd717:0xf4aa1f0840f0e862!2m2!1d2.3408278!2d48.8865728!1m5!1m1!1s0x47e66f35bf6fb8f9:0x34df9963480885bb!2m2!1d2.3402394!2d48.8883248!1m5!1m1!1s0x47e66e5b15c20e73:0x99b831d8ba0d64b2!2m2!1d2.3396449!2d48.8879815!1m5!1m1!1s0x47e66e5adc814d21:0x4d302d07164e4d08!2m2!1d2.3380417!2d48.8875533!1m5!1m1!1s0x47e66e5ab88eb4d1:0x819f032653e1c192!2m2!1d2.3371292!2d48.8873961!1m5!1m1!1s0x47e66e4fa272f2b7:0xbdfb4a918e2e8b46!2m2!1d2.3335787!2d48.8849433!1m5!1m1!1s0x47e66e4eff6f0c89:0xf44e90af87482111!2m2!1d2.3322519!2d48.8841232!3e2?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+        >
+          路線
+        </a>
         <b>聖心堂（Sacré-Cœur）</b>
         <p>
           1914

@@ -357,3 +357,31 @@ select {
   max-width: 100%;
   height: auto;
 }
+.link,
+.notice h2 {
+  color: red !important;
+}
+
+.notice li {
+  color: rgba(220, 14, 93, 0.739) !important;
+
+  list-style-type: "*";
+}
+.notice h2 {
+  margin-top: 30px;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  font-size: 24px !important;
+}
+.notice b {
+  line-height: 2;
+}
+span {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.ticket a {
+  color: blue !important;
+  text-decoration-skip-ink: none;
+}
